@@ -7,7 +7,7 @@
     <title>Log In</title>
 
     <!-- Icon Shortcut -->
-    <link rel="shortcut icon" href="../sigercep/app/dist/img/rs.png">
+    <link rel="shortcut icon" href="/app/dist/img/rs.png">
     <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-iYQeCzEYFbKjA/T2uDLTpkwGzCiq6soy8tYaI1GyVh/UjpbCx/TYkiZhlZB6+fzT" crossorigin="anonymous">
     <!-- Google Font: Source Sans Pro -->
@@ -28,13 +28,13 @@
 
         @font-face {
             font-family: 'SegoeUIBold';
-            src: url('../sigercep/app/dist/font/SegoeUIBold.woff');
+            src: url('/app/dist/font/SegoeUIBold.woff');
         }
 
 
         @font-face {
             font-family: 'SegoeUI';
-            src: url('../sigercep/app/dist/font/SegoeUI.woff');
+            src: url('/app/dist/font/SegoeUI.woff');
         }
 
 
@@ -177,7 +177,7 @@
             </div>
 
             <div class="bg col-md-6">
-                <img src="../sigercep/app/dist/img/hmr.png" alt="background" height="570px">
+                <img src="/app/dist/img/hmr.png" alt="background" height="570px">
             </div>
         </div>
     </div>

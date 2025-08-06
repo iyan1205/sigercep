@@ -507,7 +507,7 @@ include('../../access.php')
                                 file_put_contents($target_file, $tanda_tangan_decoded);
 
                                 $nama_file_tanda_tangan = mysqli_real_escape_string($koneksi, $nama_file_tanda_tangan);
-
+                                
                                 $sql = "INSERT INTO data_peminjaman (nama, unit, tanggal, barang, tanda_tangan, waktu_input) 
                                 VALUES ('$nama', '$unit', '$tanggal', '$barang', '$nama_file_tanda_tangan', '$waktu_input')";
 
