@@ -520,6 +520,7 @@ $data = mysqli_fetch_assoc($result);
                                                     "Keuangan",
                                                     "Komite Medik",
                                                     "Komite Mutu",
+                                                    "Komite PPI",
                                                     "Laboratorium",
                                                     "Marketing",
                                                     "Manager",

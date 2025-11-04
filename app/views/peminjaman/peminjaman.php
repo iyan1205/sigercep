@@ -542,10 +542,11 @@ include('../../access.php')
                                                 <option value="ISS">ISS</option>
                                                 <option value="IT">IT</option>
                                                 <option value="Kesehatan Lingkungan">Kesehatan Lingkungan</option>
-                                                <option value="Kanit">Kanit</option>
+                                                <option value="Kains">Kains</option>
                                                 <option value="Keuangan">Keuangan</option>
                                                 <option value="Komite Medik">Komite Medik</option>
                                                 <option value="Komite Mutu">Komite Mutu</option>
+                                                <option value="Komite PPI">Komite PPI</option>
                                                 <option value="Laboratorium">Laboratorium</option>
                                                 <option value="Marketing">Marketing</option>
                                                 <option value="Manager">Manager</option>

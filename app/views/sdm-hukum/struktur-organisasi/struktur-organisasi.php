@@ -474,7 +474,7 @@ include('../../../access.php')
                                 </div>
                                 <!-- /.card-header -->
                                 <!-- .img -->
-                                <img src="/sigercep/app/dist/img/New.png" alt="Stuktur Organisasi" class="img-fluid img-thumbnail">
+                                <img src="../../../dist/img/New.png" alt="Stuktur Organisasi" class="img-fluid img-thumbnail">
                                 <!-- /.img -->
                             </div>
                             <!-- /.card -->

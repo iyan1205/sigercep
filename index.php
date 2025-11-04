@@ -13,28 +13,28 @@
     <!-- Google Font: Source Sans Pro -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,400i,700&display=fallback">
     <!-- Font Awesome -->
-    <link rel="stylesheet" href="app/plugins/fontawesome-free/css/all.min.css">
+    <link rel="stylesheet" href="sigercep/app/plugins/fontawesome-free/css/all.min.css">
     <!-- SweetAlert2 -->
-    <link rel="stylesheet" href="app/plugins/sweetalert2-theme-bootstrap-4/bootstrap-4.min.css">
+    <link rel="stylesheet" href="sigercep/app/plugins/sweetalert2-theme-bootstrap-4/bootstrap-4.min.css">
     <!-- Toastr -->
-    <link rel="stylesheet" href="app/plugins/toastr/toastr.min.css">
+    <link rel="stylesheet" href="sigercep/app/plugins/toastr/toastr.min.css">
     <!-- Theme style -->
-    <link rel="stylesheet" href="app/dist/css/adminlte.min.css">
+    <link rel="stylesheet" href="sigercep/app/dist/css/adminlte.min.css">
     <!-- jQuery -->
-    <script src="app/plugins/jquery/jquery.min.js"></script>
+    <script src="sigercep/app/plugins/jquery/jquery.min.js"></script>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
         @import url('https://fonts.cdnfonts.com/css/segoe-ui-4?styles=18004');
 
         @font-face {
             font-family: 'SegoeUIBold';
-            src: url('/app/dist/font/SegoeUIBold.woff');
+            src: url('/sigercep/app/dist/font/SegoeUIBold.woff');
         }
 
 
         @font-face {
             font-family: 'SegoeUI';
-            src: url('/app/dist/font/SegoeUI.woff');
+            src: url('/sigercep/app/dist/font/SegoeUI.woff');
         }
 
 
@@ -177,22 +177,22 @@
             </div>
 
             <div class="bg col-md-6">
-                <img src="/app/dist/img/hmr.png" alt="background" height="570px">
+                <img src="/sigercep/app/dist/img/hmr.png" alt="background" height="570px">
             </div>
         </div>
     </div>
 </body>
 
 <!-- jQuery -->
-<script src="app/plugins/jquery/jquery.min.js"></script>
+<script src="sigercep/app/plugins/jquery/jquery.min.js"></script>
 <!-- Bootstrap 4 -->
-<script src="app/plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="sigercep/app/plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
 <!-- SweetAlert2 -->
-<script src="app/plugins/sweetalert2/sweetalert2.min.js"></script>
+<script src="sigercep/app/plugins/sweetalert2/sweetalert2.min.js"></script>
 <!-- Toastr -->
-<script src="app/plugins/toastr/toastr.min.js"></script>
+<script src="sigercep/app/plugins/toastr/toastr.min.js"></script>
 <!-- AdminLTE App -->
-<script src="app/dist/js/adminlte.min.js"></script>
+<script src="sigercep/app/dist/js/adminlte.min.js"></script>
 
 <?php
 $x = isset($_GET['error']);
